@@ -1,0 +1,21 @@
+
+
+python app.py
+
+docker build -t titanic-ml-api .
+
+docker images
+
+docker run -p 5000:5000 titanic-ml-api
+
+docker ps
+
+docker login
+
+docker tag titanic-ml-api musfiraumar/titanic-ml-api
+
+docker push musfiraumar/titanic-ml-api
+
+docker pull musfiraumar/titanic-ml-api
+
+docker run -p 5000:5000 musfiraumar/titanic-ml-api
